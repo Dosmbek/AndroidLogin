@@ -1,6 +1,7 @@
 <resources>
     <string name="app_name">Activity_app</string>
     <string name="hello_world">Hello World!</string>
+    <string name="increment">Increment</string>
 
 
 </resources>
